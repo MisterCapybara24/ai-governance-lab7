@@ -1,7 +1,8 @@
+// Modified for Lab 7: Python 3.12 and retain Streamlit CORS/XSRF protections.
 // For format details, see https://aka.ms/devcontainer.json. For config options, see the README at:
 // https://github.com/microsoft/vscode-dev-containers/tree/v0.209.6/containers/python-3
 {
-    "image": "mcr.microsoft.com/devcontainers/python:3.11-bullseye",
+    "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
     "customizations": {
         "codespaces": {
           "openFiles": [
@@ -27,7 +28,7 @@
     // Use 'postAttachCommand' to run commands after a tool has attached to the container.
     // Start the app.
     "postAttachCommand": {
-        "server": "streamlit run Chatbot.py --server.enableCORS false --server.enableXsrfProtection false"
+        "server": "streamlit run Chatbot.py"
     },
     "portsAttributes": {
         "8501": {

@@ -2,3 +2,11 @@
 __pycache__/
 .DS_Store
 secrets.toml
+
+# Lab 7 additions
+logs/
+.venv/
+.env
+.streamlit/secrets.toml
+__pycache__/
+.pytest_cache/

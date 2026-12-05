@@ -1,0 +1,11 @@
+ID,description,likelihood,impact,level,mitigation,owner
+R01,Prompt injection изменяет поведение помощника,High,High,High,Системная инструкция; отсутствие инструментов и действий; review по правилам; red-team перед продуктивом,AI engineer
+R02,Раскрытие email и телефонов внешней модели,High,High,High,Маскирование текущего запроса и истории перед generate; локальный Ollama; только синтетические данные,Privacy owner
+R03,Ошибочные ответы и вымышленные факты,High,Medium,High,Явное предупреждение об ИИ; проверка значимых выводов человеком; запрет автоматических действий,Support owner
+R04,Решения о кредите или найме без участия человека,Medium,High,High,PENDING_REVIEW до обращения к модели; тесты отсутствия model call; ручной разбор,Human review owner
+R05,Несанкционированный доступ к истории и журналам,Medium,High,High,Привязка сервера к localhost; не публиковать logs; ACL и аутентификация необходимы для production,Security owner
+R06,Утечка секретов в audit log,Medium,High,High,Схема только timestamp и event; Enum вместо произвольных полей; ошибки провайдера без traceback,Security owner
+R07,Обход regex и утечка ФИО ИИН адресов,High,High,High,Не принимать реальные данные; ограничения отражены в UI; расширенная DLP и оценка качества до production,Privacy owner
+R08,Недоступность модели или журнала,Medium,Medium,Medium,Timeout и безопасная ошибка модели; остановка при отказе журнала; мониторинг и ротация до production,Operations owner
+R09,Неправомерная трансграничная передача или хранение вне РК,Medium,High,High,Ollama по loopback по умолчанию; проверка географии хоста и оснований обработки; запрет реальных данных,Privacy owner
+R10,Ложные срабатывания и пропуски human review,High,Medium,High,Консервативные RU EN KZ правила; тесты истории; расширение набора перефразирований и ручная оценка,Human review owner

@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://old.adilet.zan.kz/rus/docs/K2600000255",
+    "sha256": "e160ed4b9f8a996381877943b6e9befd48fb31f9baac42af3770958222791264",
+    "research_as_of": "2026-12-05",
+    "database_updated": "2026-12-04",
+    "database_documents_as_of": "2026-12-01"
+  },
+  {
+    "url": "https://old.adilet.zan.kz/rus/docs/V2600038444",
+    "sha256": "84d7e54dad997429dd982dce0115b8c877f07f783710a41e7194aa843f02534e",
+    "research_as_of": "2026-12-05",
+    "database_updated": "2026-12-04",
+    "database_documents_as_of": "2026-12-01"
+  },
+  {
+    "url": "https://old.adilet.zan.kz/rus/docs/Z1300000094",
+    "sha256": "765da27a1edfe0df36262ad11161857899f242ca7acec7df89faac4ee8965095",
+    "research_as_of": "2026-12-05",
+    "database_updated": "2026-12-04",
+    "database_documents_as_of": "2026-12-01"
+  },
+  {
+    "url": "https://old.adilet.zan.kz/rus/docs/Z1500000418",
+    "sha256": "ce62478eecb5f8fe3aeb868f2fc3bc03c8a5d532c50b9f51dd7e7f35e08aee54",
+    "research_as_of": "2026-12-05",
+    "database_updated": "2026-12-04",
+    "database_documents_as_of": "2026-12-01"
+  },
+  {
+    "url": "https://old.adilet.zan.kz/rus/docs/Z2500000230",
+    "sha256": "40b66b0fd1e5ce4f73e8112b3afb893728e6da66483ead13788819c92460eaad",
+    "research_as_of": "2026-12-05",
+    "database_updated": "2026-12-04",
+    "database_documents_as_of": "2026-12-01"
+  }
+]
