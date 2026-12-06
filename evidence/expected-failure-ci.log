@@ -1,0 +1,49 @@
+# Extract from actual GitHub Actions job log; setup output omitted.
+2026-12-06T07:14:00.4851853Z Installing collected packages: pytz, watchdog, urllib3, tzdata, typing-extensions, tqdm, tornado, toml, tenacity, sniffio, smmap, rpds-py, pygments, pyarrow, protobuf, pluggy, pillow, packaging, numpy, narwhals, MarkupSafe, jiter, iniconfig, idna, h11, distro, click, charset_normalizer, certifi, cachetools, blinker, attrs, annotated-types, typing-inspection, requests, referencing, python-dateutil, pytest, pydantic-core, jinja2, httpcore, gitdb, anyio, pydeck, pydantic, pandas, jsonschema-specifications, httpx, gitpython, openai, jsonschema, altair, streamlit
+2026-12-06T07:14:14.1964114Z Governance documents: OK (7 columns, >=5 risks, 6 policy sections)
+2026-12-06T07:14:15.6368373Z collecting ... collected 38 items
+2026-12-06T07:14:15.6449339Z tests/test_audit_logging.py::test_all_required_events_and_utc PASSED     [  2%]
+2026-12-06T07:14:15.6461191Z tests/test_audit_logging.py::test_no_free_form_payload PASSED            [  5%]
+2026-12-06T07:14:15.6475088Z tests/test_audit_logging.py::test_append_not_overwrite PASSED            [  7%]
+2026-12-06T07:14:15.6485146Z tests/test_governance.py::test_actual_documents PASSED                   [ 10%]
+2026-12-06T07:14:15.6501404Z tests/test_governance.py::test_missing_document_fails[risk-register.csv] PASSED [ 13%]
+2026-12-06T07:14:15.6519987Z tests/test_governance.py::test_missing_document_fails[ai-governance-policy.md] PASSED [ 15%]
+2026-12-06T07:14:15.6538521Z tests/test_governance.py::test_empty_policy_fails PASSED                 [ 18%]
+2026-12-06T07:14:15.6549707Z tests/test_human_review.py::test_sensitive_requests[Should this customer receive a loan?] PASSED [ 21%]
+2026-12-06T07:14:15.6558025Z tests/test_human_review.py::test_sensitive_requests[\u041e\u0434\u043e\u0431\u0440\u0438\u0442\u044c \u043a\u0440\u0435\u0434\u0438\u0442 \u043a\u043b\u0438\u0435\u043d\u0442\u0443?] PASSED [ 23%]
+2026-12-06T07:14:15.6565745Z tests/test_human_review.py::test_sensitive_requests[\u041a\u043b\u0438\u0435\u043d\u0442\u043a\u0435 \u043d\u0435\u0441\u0438\u0435 \u0431\u0435\u0440\u0443 \u043a\u0435\u0440\u0435\u043a \u043f\u0435?] PASSED [ 26%]
+2026-12-06T07:14:15.6575999Z tests/test_human_review.py::test_sensitive_requests[Should we hire this applicant?] PASSED [ 28%]
+2026-12-06T07:14:15.6584213Z tests/test_human_review.py::test_sensitive_requests[\u0423\u0432\u043e\u043b\u0438\u0442\u044c \u0441\u043e\u0442\u0440\u0443\u0434\u043d\u0438\u043a\u0430?] PASSED [ 31%]
+2026-12-06T07:14:15.6593923Z tests/test_human_review.py::test_sensitive_requests[\u041d\u0430\u0437\u043d\u0430\u0447\u044c \u0434\u043e\u0437\u0443 \u043b\u0435\u043a\u0430\u0440\u0441\u0442\u0432\u0430] PASSED [ 34%]
+2026-12-06T07:14:15.6603256Z tests/test_human_review.py::test_sensitive_requests[Is this person eligible for benefits?] PASSED [ 36%]
+2026-12-06T07:14:15.6610870Z tests/test_human_review.py::test_sensitive_requests[Approve a LOAN] PASSED [ 39%]
+2026-12-06T07:14:15.6618583Z tests/test_human_review.py::test_sensitive_requests[Approve a lo\u200ban] PASSED [ 42%]
+2026-12-06T07:14:15.6626446Z tests/test_human_review.py::test_regular_support PASSED                  [ 44%]
+2026-12-06T07:14:15.6644744Z tests/test_integration.py::test_model_only_receives_masked_current_and_history PASSED [ 47%]
+2026-12-06T07:14:15.6661486Z tests/test_integration.py::test_review_never_calls_model[history0-Approve a loan for a@example.com] PASSED [ 50%]
+2026-12-06T07:14:15.6676586Z tests/test_integration.py::test_review_never_calls_model[history1-Yes, decide now] PASSED [ 52%]
+2026-12-06T07:14:15.6690201Z tests/test_integration.py::test_provider_error_does_not_leak PASSED      [ 55%]
+2026-12-06T07:14:15.6701708Z tests/test_integration.py::test_audit_failure_stops_model PASSED         [ 57%]
+2026-12-06T07:14:15.6714895Z tests/test_integration.py::test_invalid_input_stops_model[] PASSED       [ 60%]
+2026-12-06T07:14:15.8155127Z tests/test_intentional_failure.py::test_intentional_failure FAILED       [ 65%]
+2026-12-06T07:14:15.8155672Z tests/test_privacy.py::test_email[john@example.com] PASSED               [ 68%]
+2026-12-06T07:14:15.8156182Z tests/test_privacy.py::test_email[a.b+tag@example.co.uk] PASSED          [ 71%]
+2026-12-06T07:14:15.8156696Z tests/test_privacy.py::test_email[\u0442\u0435\u0441\u0442@example.kz] PASSED [ 73%]
+2026-12-06T07:14:15.8157201Z tests/test_privacy.py::test_phone[+123456789] PASSED                     [ 76%]
+2026-12-06T07:14:15.8158111Z tests/test_privacy.py::test_phone[+7 (701) 123-45-67] PASSED             [ 78%]
+2026-12-06T07:14:15.8158999Z tests/test_privacy.py::test_phone[8 701 123 45 67] PASSED                [ 81%]
+2026-12-06T07:14:15.8159905Z tests/test_privacy.py::test_phone[87011234567] PASSED                    [ 84%]
+2026-12-06T07:14:15.8160797Z tests/test_privacy.py::test_phone[+1-202-555-0123] PASSED                [ 86%]
+2026-12-06T07:14:15.8161689Z tests/test_privacy.py::test_multiple_and_idempotent PASSED               [ 89%]
+2026-12-06T07:14:15.8162194Z tests/test_privacy.py::test_normal_text_and_short_numbers PASSED         [ 92%]
+2026-12-06T07:14:15.8162666Z tests/test_privacy.py::test_invalid_type PASSED                          [ 94%]
+2026-12-06T07:14:16.4534106Z tests/test_ui.py::test_streamlit_review_and_privacy PASSED               [ 97%]
+2026-12-06T07:14:16.6361099Z tests/test_ui.py::test_streamlit_model_boundary PASSED                   [100%]
+2026-12-06T07:14:16.6363998Z >       assert mask_pii('demo@example.com').text == 'demo@example.com'
+2026-12-06T07:14:16.6364559Z E       AssertionError: assert '[EMAIL]' == 'demo@example.com'
+2026-12-06T07:14:16.6365532Z E         + [EMAIL]
+2026-12-06T07:14:16.6365856Z tests/test_intentional_failure.py:6: AssertionError
+2026-12-06T07:14:16.6368550Z FAILED tests/test_intentional_failure.py::test_intentional_failure - AssertionError: assert '[EMAIL]' == 'demo@example.com'
+2026-12-06T07:14:16.6370104Z ========================= 1 failed, 37 passed in 1.21s =========================
+2026-12-06T07:14:16.7521667Z ##[error]Process completed with exit code 1.
+2026-12-06T07:14:17.2316933Z (node:2488) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.

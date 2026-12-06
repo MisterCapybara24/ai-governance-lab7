@@ -47,7 +47,7 @@ def test_audit_failure_stops_model(tmp_path):
         handle_request('Hello', [], model, log)
     model.assert_not_called()
 
-@pytest.mark.parametrize('prompt', ['', 'x' * 8001])
+@pytest.mark.parametrize('prompt', ['', 'x' * 8001], ids=['empty', 'oversize'])
 def test_invalid_input_stops_model(tmp_path, prompt):
     model = Mock()
     assert handle_request(prompt, [], model, AuditLogger(tmp_path / 'a')).status == 'REJECTED'

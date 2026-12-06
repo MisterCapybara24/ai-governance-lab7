@@ -1,0 +1,18 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+__________________________ test_intentional_failure ___________________________
+
+    def test_intentional_failure():
+        # DEMONSTRATION ONLY: deliberately wrong expectation; never merge into main.
+>       assert mask_pii('demo@example.com').text == 'demo@example.com'
+E       AssertionError: assert '[EMAIL]' == 'demo@example.com'
+E         
+E         - demo@example.com
+E         + [EMAIL]
+
+tests\test_intentional_failure.py:6: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_intentional_failure.py::test_intentional_failure - Assertio...
+1 failed in 0.13s
+
+Expected exit code: 1
